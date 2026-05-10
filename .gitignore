@@ -1,0 +1,15 @@
+data/
+*.pdf
+.env
+.env.local
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+.vscode/
+.idea/
+.DS_Store
+*.sqlite3
